@@ -1,0 +1,52 @@
+@use "variables" as *;
+@use "components";
+
+:root {
+    --color-deep-blue: #{$color-deep-blue};
+    --color-purple: #{$color-purple};
+    --color-pink: #{$color-pink};
+    --color-gold: #{$color-gold};
+    --color-white: #{$color-white};
+    --color-dark: #{$color-dark};
+    --bg: #{$color-bg};
+    --panel: #{$color-panel};
+    --panel-strong: #{$color-panel-strong};
+    --line: #{$color-line};
+    --text: #{$color-text};
+    --muted: #{$color-muted};
+    --pink: var(--color-pink);
+    --purple: var(--color-purple);
+    --blue: #{$color-blue};
+    --gold: var(--color-gold);
+    --shadow: #{$shadow-stage};
+    --radius: #{$radius-stage};
+}
+
+html {
+    box-sizing: border-box;
+}
+
+body {
+    box-sizing: inherit;
+    margin: 0;
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 15% 18%, $color-party-pink, $color-transparent 28%),
+        radial-gradient(circle at 85% 10%, $color-party-blue, $color-transparent 26%),
+        radial-gradient(circle at 50% 100%, $color-party-gold, $color-transparent 30%),
+        linear-gradient(145deg, $color-page-start 0%, $color-deep-blue 45%, $color-dark 100%);
+    color: var(--text);
+    font-family: $font-main;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        linear-gradient(90deg, $color-grid-line 1px, $color-transparent 1px),
+        linear-gradient($color-grid-line 1px, $color-transparent 1px);
+    background-size: 26px 26px;
+    mask-image: linear-gradient(to bottom, $color-light-mask, $color-transparent);
+    pointer-events: none;
+}

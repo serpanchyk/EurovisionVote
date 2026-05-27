@@ -1,0 +1,17 @@
+{
+    "name": "eurovote-2026-party",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build:css": "sass frontend/src/styles/main.scss frontend/src/styles/main.css --no-source-map",
+        "watch:css": "sass --watch frontend/src/styles/main.scss frontend/src/styles/main.css --no-source-map",
+        "lint": "eslint **/*.js --ignore-pattern node_modules/"
+    },
+    "devDependencies": {
+        "eslint": "^6.8.0",
+        "eslint-config-airbnb-base": "^14.0.0",
+        "eslint-plugin-import": "^2.20.1",
+        "sass": "^1.69.5"
+    }
+}

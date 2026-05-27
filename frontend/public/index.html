@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EuroVote 2026 Party</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+    <!-- application shell -->
+    <div class="app-shell">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">EuroVote 2026 Party</p>
+                <h1>One live Eurovision voting board for the whole party.</h1>
+            </div>
+            <nav id="topbar-nav" class="topbar-nav"></nav>
+        </header>
+        <main id="app" class="app-main"></main>
+        <footer class="footer">
+            <p>EuroVote 2026 Party runs one shared live voting session for every guest.</p>
+        </footer>
+    </div>
+    <!-- overlays and notifications -->
+    <div id="notification-root" class="notification-root" aria-live="polite"></div>
+    <div id="modal-root"></div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
